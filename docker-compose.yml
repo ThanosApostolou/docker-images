@@ -9,6 +9,16 @@ services:
         - docker.io/thanosapostolou/nginx:latest
         - docker.io/thanosapostolou/nginx:${NGINX_TAG_MAJOR}
 
+  nginx-coaraza:
+    image: docker.io/thanosapostolou/nginx-coaraza:${NGINX_TAG}
+    build:
+      context: ./nginx-coaraza
+      args:
+        NGINX_TAG: ${NGINX_TAG}
+      tags:
+        - docker.io/thanosapostolou/nginx-coaraza:latest
+        - docker.io/thanosapostolou/nginx-coaraza:${NGINX_TAG_MAJOR}
+
   builder-jdk:
     image: docker.io/thanosapostolou/builder-jdk:${BUILDER_JDK_TAG}
     build:

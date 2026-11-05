@@ -1,0 +1,4 @@
+**
+!Dockerfile
+!nginx.conf
+!nginx-prometheus-exporter.sh
